@@ -1,5 +1,5 @@
 {
-  "name": "octagon-mcp",
+  "name": "@iflow-mcp/octagon-mcp-server",
   "version": "1.0.22",
   "description": "MCP server for Octagon API. Provides specialized AI agents for investment research of public and private markets.",
   "main": "dist/index.js",
